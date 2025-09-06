@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+.center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    transition: all 0.6s ease;
+}
+
+h1{
+    color: #1d1a1a;
+    font-size: 100px;
+    transition: all 0.6s ease;
+}
+
+h1:hover{
+    color: #8b8a8e;
+    cursor: pointer;
+}
+
+.center:hover{
+    padding : 20px;
+    background-color: #242323;
+    border-radius: 10px;
+}
